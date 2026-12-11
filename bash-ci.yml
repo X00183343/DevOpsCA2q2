@@ -2,7 +2,7 @@ name: hello.sh check
 
 on:
   push:
-    branches: [ main ]
+    branches: [ BASH-CI ]
     paths:
       - '**.sh'
 
