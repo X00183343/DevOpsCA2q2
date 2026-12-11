@@ -1,4 +1,10 @@
+name: hello.sh check
 
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.sh'
 
 jobs:
   ci-bash:
