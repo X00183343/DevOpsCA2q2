@@ -1,0 +1,716 @@
+    1  ls -a
+    2  cat user.txt
+    3  git clone https://github.com/X00183343/devopsCA1sw.git
+    4  ls -la
+    5  cd CA1-SOFTWARE
+    6  ls -la
+    7  git add .
+    8  git status
+    9  git commit -m "user/setup push"
+   10  git push origin main
+   11  ls -la
+   12  git status
+   13  git switch https://github.com/X00183343/devopsCA1sw.git
+   14  git log
+   15  git init
+   16  git clone https://github.com/X00183343/devopsCA1sw.git
+   17  git status
+   18  git add .
+   19  ls -la
+   20  git status
+   21  git push
+   22  git repo
+   23  ls -la
+   24  git remote add origin https://github.com/X00183343/devopsCA1sw.git
+   25  git push origin https://github.com/X00183343/devopsCA1sw.git
+   26  git remote add origin https://github.com/X00183343/devopsCA1sw.git
+   27  git switch origin
+   28  git checkout origin
+   29  git push
+   30  clear
+   31  git log
+   32  git status
+   33  git switch origin
+   34  git remote add origin main
+   35  git status
+   36  git add .
+   37  ls- la
+   38  ls -la
+   39  cd devopsCA1sw
+   40  ls -la
+   41  cd..
+   42  cd
+   43  cd CA1-SOFTWARE
+   44  git add user-setup.sh
+   45  git add user.txt
+   46  cd devopsCA1sw
+   47  git commit -m "user"
+   48  git push
+   49  git clone https://github.com/pearse11-4/CA1-SOFTWARE
+   50  rm CA1-SOFTWARE
+   51  delete CA1-SOFTWARE
+   52  ls -la
+   53  CD CA1-SOFTWARE
+   54  cd CA1-software
+   55  ls -la
+   56  cd CA1-SOFTWARE
+   57  ls -la
+   58  git add user-setup.sh
+   59  git commit -m "user"
+   60  git add
+   61  git add .
+   62  git switch main
+   63  git add .
+   64  git push
+   65  clear
+   66  git push
+   67  clear
+   68  git status
+   69  git pull https://github.com/X00183343/devopsCA1sw.git
+   70  git ls -la
+   71  ls -la
+   72  cat user.txt
+   73  git clone https://github.com/X00183343/devopsCA1sw.git
+   74  git log
+   75  git switch main
+   76  git add user.txt
+   77  git add user-setup.sh
+   78  git remote add origin https://github.com/X00183343/devopsCA1sw.git
+   79  git push -u origin main
+   80  clear
+   81  git push -u origin main
+   82  git git init
+   83  git init
+   84  git add README.md
+   85  git commit -m "first commit"
+   86  cd devopsCA1sw
+   87  git push -u origin main
+   88  git add .
+   89  git push -u origin main
+   90  ls -la
+   91  cd
+   92  cd CA1-SOFTWARE
+   93  ls -la
+   94  git add user-setup.sh
+   95  git add user.txt
+   96  cd
+   97  git remote add origin https://github.com/X00183343/devopsCA1sw.git
+   98  git commit -m "user"
+   99  git remote add origin https://github.com/X00183343/devopsCA1sw.git
+  100  clear
+  101  cd CA1-SOFTWARE
+  102  ls -la
+  103  git status
+  104  git push
+  105  clear
+  106  cd
+  107  cd CA1-SOFTWARE
+  108  git remote add origin https://github.com/X00183343/devopsCA1sw.git
+  109  git branch -M main
+  110  git push -u origin main
+  111  ls -la
+  112  cat user-setp.sh
+  113  bash user-setup.sh
+  114  nano user-setup.sh
+  115  ls -la
+  116  cat user.txt
+  117  ls -la
+  118  rm devopsCA1SW
+  119  rm devopsCA1sw
+  120  ls -la
+  121  git init
+  122  git status
+  123  git add devopsCA1sw
+  124  git status
+  125  git add .
+  126  git push
+  127  git clone https://github.com/pearse1104/CA1-SOFTWARE/
+  128  ls -la
+  129  cd
+  130  remove CA1-SOFTWARE
+  131  rm CA1-SOFTWARE
+  132  clear
+  133  cd CA1-SOFTWARE
+  134  ls -la
+  135  cd devopsCA1sw
+  136  ls -la
+  137  git add user-setup.sh
+  138  cd
+  139  cd CA1-SOFTWARE
+  140  ls -la
+  141  cat user.txt
+  142  git clone https://github.com/X00183343/devopsCA1sw.git
+  143  git push devopsCA1sw
+  144  cd devopsCA1sw
+  145  ls -la
+  146  git push
+  147  cd
+  148  cd CA1-SOFTWARE
+  149  ls -la
+  150  git remote add origin https://github.com/X00183343/devopsCA1sw.git
+  151  git branch -M main
+  152  git push -u origin main
+  153  git add .
+  154  clear
+  155  git add.
+  156  git add .
+  157  ls -la
+  158  git add user-setup.sh
+  159  git add user.txt
+  160  git commit -m "user commits"
+  161  git push -u origin main
+  162  clear
+  163  ls -la
+  164  git checkout x00183343
+  165  git checkout https://github.com/X00183343/devopsCA1sw.git
+  166  git status
+  167  git init
+  168  git repo
+  169  git grep
+  170  git log
+  171  ls -la
+  172  git add user-setup.sh
+  173  git add user.txt
+  174  echo "# devopsCA1sw" >> README.md
+  175  git init
+  176  git add README.md
+  177  git commit -m "first commit"
+  178  git branch -M main
+  179  git remote add origin https://github.com/X00183343/devopsCA1sw.git
+  180  git push -u origin main
+  181  git status
+  182  git push -u origin main
+  183  git remote
+  184  ls -la
+  185  cd Devops Lab 11
+  186  cd 'Devops Lab 11'
+  187  ls
+  188  git add .
+  189  git clone https://github.com/X00183343/Lab-11.git
+  190  git add .
+  191  git remote -v
+  192  git status
+  193  git checkout -b main
+  194  clear
+  195  git log
+  196  ls -ls
+  197  cd Lab-11
+  198  ls -la
+  199  git add .
+  200  git commit -m "Lab 11"
+  201  git push origin main
+  202  cd..
+  203  cd .
+  204  cd ..
+  205  ls -la
+  206  cd 'Devops Lab 11.0'
+  207  ls -la
+  208  cat index.html
+  209  git add index.html
+  210  cd ..
+  211  git clone https://github.com/X00183343/Lab-11.git
+  212  ls -la
+  213  cd Lab-11
+  214  cp ~/index.html
+  215  cp 'Devops Lab 11.0'/index.html
+  216  cd ..
+  217  cd 'Devops Lab 11.0'
+  218  pwd
+  219  cd
+  220  cd Lab-11
+  221  cp /home/x00183343/Devops Lab 11.0/index.html
+  222  cp /home/x00183343/Devops Lab 11.0/index.html ~/Lab-11/
+  223  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user --password ii38M2YY8ukP7EuF
+  224  #!/bin/bash
+  225  #Bash Script to download, install Mogoshell and show current ip
+  226  # version:Sept 2026
+  227  mongopkg="mongodb-mongosh_2.12.0_amd64.deb"
+  228  mongodlurl="https://downloads.mongodb.com/compass/$mongopkg"
+  229  echo -e "\nDownloading mongopackage: $mongopkg from:"
+  230  echo -e "$mongodlurl \n"
+  231  # curl -o name_to_save_as URL
+  232  curl -o $mongopkg $mongodlurl
+  233  echo -e "\n\nInstalling package: $mongopkg :\n"
+  234  # sudo dpkg -i DEB_PACKAGE
+  235  sudo dpkg -i $mongopkg
+  236  currentip=$(curl icanhazip.com)
+  237  echo -e "\n\n*********************************************************"
+  238  echo -e "You will need add your current address: $currentip"
+  239  echo "to permitted list on the 'Network Access' page "
+  240  echo "on your MongoDB Atlas page"
+  241  echo -e "*********************************************************\n\n"
+  242  ipconfig
+  243  /ip
+  244  c;r
+  245  clear
+  246  curl ifconfig.me
+  247  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user
+  248  curl ifconfig.me
+  249  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user
+  250  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user --file StockDatabaseCreation
+  251  ls -la
+  252  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user --file StockDatabaseCreation.js
+  253  test
+  254  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user
+  255  curl ifconfig.me
+  256  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user
+  257  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user --file StockIndexing.js
+  258  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user
+  259  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user --password ii38M2YY8ukP7EuF --file stockdata_supplier.js
+  260  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user --password ii38M2YY8ukP7EuF --file stockdata_suppliers.js
+  261  h
+  262  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user --password ii38M2YY8ukP7EuF --file stockdata_stores.js
+  263  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user --password ii38M2YY8ukP7EuF --file stockdata_products.js
+  264  d
+  265  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user --password ii38M2YY8ukP7EuF --file stockdata_inventory.js
+  266  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user --password ii38M2YY8ukP7EuF --file stockdata_stockmovement.js
+  267  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user --password ii38M2YY8ukP7EuF --file databaseVerification.js
+  268  db.inventory.aggregate([
+  269  ]);
+  270  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user
+  271  curl ipconfig.me
+  272  curl ifconfig.me
+  273  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user
+  274  curl ifconfig.me
+  275  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user
+  276  curl ifconfig.me
+  277  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user --password ii38M2YY8ukP7EuF
+  278  curl ifconfig.me
+  279  clear
+  280  mongosh "mongodb+srv://advanceddatabaseca2.hfd6lby.mongodb.net/" --apiVersion 1 --username x00183343_db_user --password ii38M2YY8ukP7EuF
+  281  mongosh --version
+  282  git clone https://github.com/X00183343/Lab-9.git
+  283  nano validate-data.sh
+  284  bash validate-data.sh "x00183343" "0851112222"
+  285  nano validate-data.sh
+  286  bash validate-data.sh "x00183343" "0851112222"
+  287  bash validate-data.sh "x00183343" "08511155555555"
+  288  bash validate-data.sh "leon oneill" "0851115555"
+  289  ls
+  290  cd Lab-9
+  291  ls -la
+  292  mkdir -p .github/workflows
+  293  nano .github/workflows/basictests.yml
+  294  gh run list
+  295  gh run watch
+  296  gh auth login
+  297  gh auth status
+  298  gh run list
+  299  chmod +x validate-data.sh
+  300  cd
+  301  ls -la
+  302  chmod +x validate-data.sh
+  303  git add validate-data.sh .github/workflows/basictests.yml
+  304  mv /path/shown/above/validate-data.sh ~/Lab-9/
+  305  mv /validate-data.sh ~/Lab-9/
+  306  ls
+  307  mv ~/validate-data.sh ~/Lab-9/
+  308  cd Lab-9
+  309  ls
+  310  ls -la
+  311  chmod +x validate-data.sh
+  312  git add validate-data.sh .github/workflows/basictests.yml
+  313  git commit -m "Add validate-data script and basic tests workflow"
+  314  git push
+  315  gh run list
+  316  gh run watch
+  317  git add .
+  318  git push
+  319  git clone https://github.com/X00183343/Lab-9.git
+  320  git checkout test
+  321  git origin test
+  322  git --help
+  323  git switch test
+  324  git switch -b test
+  325  git checkout -b test
+  326  git status
+  327  ls -la
+  328  nano validate-data.sh
+  329  git add .
+  330  git push
+  331  git status
+  332  git rm --cached Lab-9
+  333  git rm --cached -f Lab-9
+  334  git status
+  335  ls -a Lab-9
+  336  git add validate-data.sh .github/workflows/basictests.yml
+  337  git commit -m "Change max name length to 20"
+  338  git push -u origin test
+  339  gh run list
+  340  nano validate-data.sh
+  341  git add .github/workflows/basictests.yml validate-data.sh
+  342  git commit -m "Run action on main and test, update tests for max name length 20"
+  343  git push -u origin test
+  344  gh run list
+  345  gh run list --branch test
+  346  cat .github/workflows/basictests.yml
+  347  nano validate-daa.sh
+  348  nano validate-data.sh
+  349  cat .github/workflows/basictests.yml
+  350  nano validate-data.sh
+  351  git add .github/workflows/basictests.yml
+  352  git commit -m "Fix workflow: main and test branches, verify output"
+  353  git push
+  354  gh run list --branch test
+  355  cd ~/Lab-9
+  356  cat .github/workflows/basictests.yml
+  357  ls -la
+  358  nano validate-data.sh
+  359  cat .github/workflows/basictests.yml
+  360  cd ~/Lab-9
+  361  rm .github/workflows/basictests.yml
+  362  nano .github/workflows/basictests.yml
+  363  cat .github/workflows/basictests.yml
+  364  git add .github/workflows/basictests.yml
+  365  git commit -m "Fix workflow: main and test branches, verify output"
+  366  git push
+  367  history>history.txt
+  368  git add history.txt
+  369  git push
+  370  git status
+  371  git commit "history"
+  372  git commit -m "history"
+  373  git push
+  374  git checkout main
+  375  git status
+  376  git checkout main
+  377  git add validate-data.sh
+  378  git commit -m "Clean up validate-data script"
+  379  git push
+  380  git checkout main
+  381  git pull
+  382  git merge test
+  383  git push
+  384  cd
+  385  ls -la
+  386  cd Lab-9
+  387  ls -la
+  388  cd
+  389  tar xvf doc.tar
+  390  ls -la
+  391  cat docker-bash/
+  392  cat docker-bash
+  393  cleasr
+  394  clear
+  395  ls -la
+  396  cd docker-bash
+  397  ls -la
+  398  cat dockerfile
+  399  docker build -t bash .
+  400  docker run -t bash
+  401  nano dockerfile
+  402  cd
+  403  cd docker-your-bash
+  404  ls -la
+  405  nano urhellow.sh
+  406  mk dockerfile
+  407  nano ur-bash
+  408  ls -ls
+  409  nano ur-bash
+  410  docker run -t bash .
+  411  nano ur-bash
+  412  docker run -t bash .
+  413  nano ur-bash
+  414  docker build -t .
+  415  docker build -t ur-bash .
+  416  docker build -t .
+  417  cat urhellow.sh
+  418  docker build -t ur-bash .
+  419  ls -la
+  420  cat ur-bash
+  421  mv ur-bash Dockerfile
+  422  docker build -t ur-bash .
+  423  docker run --name ur-bash ur-bash
+  424  docker ps -a
+  425  git clone https://github.com/X00183343/Lab11.1.git
+  426  ls -la
+  427  mv index.html/lab11.1
+  428  mv --help
+  429  cd lab11.1
+  430  cd Lab11.1
+  431  cp /index.html /Lab11.1
+  432  cd
+  433  mv index.html Lab11.1/
+  434  cd Lab11.1
+  435  ls -la
+  436  git pull origin main
+  437  git add .
+  438  git commit "index push to main"
+  439  git commit -m "index push to main"
+  440  git push
+  441  mkdir -p .github/workflows
+  442  nano .github/workflows/cicd.yml
+  443  git add .
+  444  git commit -m "cicd v1"
+  445  git push origin main
+  446  ls -la
+  447  cd
+  448  ls -la
+  449  mv index.html Lab11.1/
+  450  cd Lab11.1
+  451  ls -la
+  452  git add index.html
+  453  git commit -m "cicd v2"
+  454  git push origin main
+  455  git push
+  456  nano index.html
+  457  git add .
+  458  git commit -m "cicd v2"
+  459  git push
+  460  nano index.html
+  461  git add .
+  462  git commit -m "cicd-v3"
+  463  git push
+  464  nano hello.sh
+  465  ls -la
+  466  cat hello.sh
+  467  ls -la
+  468  cd Lab11.1
+  469  ls -la
+  470  nano .github/workflows/shellcheck.yml
+  471  ls -la
+  472  git add .
+  473  git commit -m "added bash script and shell CI"
+  474  git push origin main
+  475  git fetch https://github.com/X00183343/Lab11.1.git
+  476  git add .
+  477  git commit -m "added bash script and shell CI"
+  478  git push origin main
+  479  git pull
+  480  git pull --no-rebase origin main
+  481  git push origin main
+  482  nano hello.sh
+  483  git add .
+  484  git commit -m "bash file v1"
+  485  git push origin main
+  486  ls -la
+  487  nano hello.sh
+  488  nano index.html
+  489  cat index.html
+  490  cat hello.sh
+  491  git add .
+  492  git commit -m "edit both test"
+  493  git push origin main
+  494  git pull
+  495  git pull --no-rebase origin main
+  496  git push origin main
+  497  nano index.html
+  498  git add index.html
+  499  git commit -m "edit both test"
+  500  git push origin main
+  501  gh auth login
+  502  gh auth status
+  503  git clone https://github.com/pearse1104/DevOpsCA2q1
+  504  git remote
+  505  git pull
+  506  git status
+  507  cd DevOpsCA2q1
+  508  ls -a
+  509  git remote
+  510  git remote set-url origin https://github.com/X00183343/DevOpsCA2q1.git
+  511  git add cicd.yml
+  512  git add index.html
+  513  git commit -m "first push to my repo"
+  514  git push
+  515  git pull
+  516  git pull --no-rebase origin main
+  517  git log
+  518  git push
+  519  git pull
+  520  ls -a
+  521  git add cicd.yml
+  522  git add index.html
+  523  git commit -m "first push to repo"
+  524  git push origin main
+  525  git push -u origin main
+  526  git status
+  527  git pull
+  528  git config pull.rebase false
+  529  git pull
+  530  git push
+  531  git pull
+  532  git remote -v
+  533  git pull DevOpsCA2q1
+  534  git status
+  535  git log
+  536  git pull
+  537  git add .
+  538  git push
+  539  git push --help
+  540  unminimizew
+  541  unminimize
+  542  ls -la
+  543  git remote
+  544  git remote set-url origin https://github.com/X00183343/DevOpsCA2q1.git
+  545  git remote -v
+  546  git push -u origin main
+  547  git status
+  548  git pull --no-rebase origin main
+  549  git add /help
+  550  /help
+  551  /ghelp
+  552  git init
+  553  git log
+  554  git status
+  555  git add .
+  556  git commit -m "first push"
+  557  git push -u origin main
+  558  git merge feature-branch
+  559  git merge main
+  560  git pull https://github.com/X00183343/DevOpsCA2q1.git
+  561  clear
+  562  ls -la
+  563  git remote
+  564  git checkout main
+  565  git pull
+  566  cd remote add origin https://github.com/X00183343/DevOpsCA2q1.git
+  567  git remote add origin https://github.com/X00183343/DevOpsCA2q1.git
+  568  git push -u origin main
+  569  git pull
+  570  git status
+  571  git pull
+  572  git remote
+  573  git remote push origin main
+  574  git remote -v
+  575  git fetch
+  576  git pull
+  577  git add .
+  578  git commit -m "first push"
+  579  git push -u origin main
+  580  git switch main
+  581  git pull
+  582  cd
+  583  rm DevOpsCA2q1
+  584  git clone https://github.com/pearse1104/DevOpsCA2q1.git
+  585  delete DevOpsCA2q1
+  586  cd DevOpsCA2q1
+  587  ls -la
+  588  git log
+  589  git remote
+  590  git remote set-url origin https://github.com/X00183343/DevOpsCA2q1.git
+  591  git remote -v
+  592  git branch -m main
+  593  git add .
+  594  git commit -m "first push"
+  595  git push
+  596  git pull
+  597  git pull --no-rebase origin main
+  598  cd
+  599  cd DevOpsCA2q1
+  600  git pull
+  601  git fetch
+  602  git pull
+  603  git fetch
+  604  git status
+  605  git add .
+  606  git status
+  607  git init
+  608  git add cicd.yml
+  609  git add index.html
+  610  git remote -v
+  611  git push
+  612  gitmpull
+  613  git pull
+  614  git help
+  615  git fetch https://github.com/pearse1104/DevOpsCA2q1.git
+  616  git add .
+  617  git commit -m "first push"
+  618  git push
+  619  git merge main
+  620  git merge origin
+  621  git pull
+  622  git pull --no-rebase origin main
+  623  git add .
+  624  git push
+  625  git commit
+  626  cd
+  627  git clone https://github.com/pearse/DevOpsCA2q2.git
+  628  git clone https://github.com/pearse1104/DevOpsCA2q2.git
+  629  ls -la
+  630  cd DevOpsCA2q2
+  631  ls -la
+  632  git remote add origin https://github.com/X00183343/DevOpsCA2q2.git
+  633  git remote set-url origin https://github.com/X00183343/DevOpsCA2q2.git
+  634  git remote -v
+  635  git pull
+  636  git remote add origin main https://github.com/X00183343/DevOpsCA2q2.git
+  637  git remote add main https://github.com/X00183343/DevOpsCA2q2.git
+  638  echo "# DevOpsCA2q2" >> README.md
+  639  git init
+  640  git add README.md
+  641  git commit -m "first commit"
+  642  git branch -M main
+  643  git remote add origin https://github.com/X00183343/DevOpsCA2q2.git
+  644  git push -u origin main
+  645  cd
+  646  git clone https://github.com/pearse1104/devopsCA2q1.git
+  647  cd devopsCA2q1
+  648  ls -la
+  649  git remote add origin https://github.com/X00183343/DevOpsCA2q1.git
+  650  git remote set-url origin https://github.com/X00183343/DevOpsCA2q1.git
+  651  git remote -v
+  652  git remote add main https://github.com/X00183343/DevOpsCA2q1.git
+  653  echo "# DevOpsCA2q1" >> README.md
+  654  git init
+  655  git add README.md
+  656  git commit -m "first commit"
+  657  git branch -M main
+  658  git remote add origin https://github.com/X00183343/DevOpsCA2q1.git
+  659  git push -u origin main
+  660  ls -la
+  661  cat cicd.yml
+  662  cat index.html
+  663  nano index.html
+  664  nano cicd.yml
+  665  whoami > Me.txt
+  666  history > History.txt
+  667  git add Me.txt
+  668  git add History.txt
+  669  git commit -m "Me.txt and History.txt"
+  670  git push -u origin main
+  671  cd
+  672  ls -la
+  673  cd DevOpsCA2q2
+  674  ls -la
+  675  nano hello.sh
+  676  cat hello.sh
+  677  mkdir -p .github/workflows
+  678  mv bash-ci/yml .github/workflows
+  679  mv bash-ci.yml workflows/
+  680  mv bash-ci.yml .github/workflows/
+  681  git add .
+  682  git commit -m "workflow folder commit"
+  683  git push -u origin main
+  684  git pull
+  685  cd
+  686  cd devopsCA1q1
+  687  cd DevOpsCA2q1
+  688  ls -la
+  689  git remote add origin https://github.com/X00183343/DevOpsCA2q1.git
+  690  git remote -v
+  691  nano index.html
+  692  git add index.html
+  693  git add -m "changes to index.html"
+  694  git commit -m "changes to html"
+  695  git push
+  696  git push -u origin main
+  697  git pull
+  698  git push
+  699  cd
+  700  cd DevOpsCA2q1
+  701  cd
+  702  cd DevOpsCA2q2
+  703  git checkout main
+  704  git checkout BASH-CI
+  705  git checkout -b BASH-CI
+  706  git add .
+  707  git commit -m "BASH-CI test"
+  708  git add .
+  709  git commit -m "BASH-CI test"
+  710  git push -u origin BASH-CI
+  711  git pull
+  712  git checkout main
+  713  whoami > me.txt
+  714  cat me.txt
+  715  history < History.txt
+  716  history > History.txt
